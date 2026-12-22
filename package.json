@@ -36,7 +36,7 @@
 		"@wordpress/env": "^12.4.1",
 		"@wordpress/scripts": "^38.0.1",
 		"size-limit": "^14.3.0",
-		"typescript": "~7.0.2"
+		"typescript": "~7.1.2"
 	},
 	"scripts": {
 		"build": "wp-scripts build --experimental-modules",
